@@ -6,7 +6,7 @@ comments: false
 
 # Obligatory information / Imprint  
 
-(Note: This is a private website and does therefore not require an imprint.)  
+(Note: This is a private/non-comercial website and does therefore not require an imprint.)  
 
 Markus Petzsch    
 
