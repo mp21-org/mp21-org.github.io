@@ -139,6 +139,14 @@
             {{ partial "staticman-comments.html" . }}
           </div>
         {{ end }}
+
+              <disgus-comments
+        pubkey="fa80a09092fae80821d3dda28ebdbbcabbd4ca3492a89b1fc70d0fc176644e20"
+        relays="wss://nostr.einundzwanzig.space,wss://relay.primal.net"
+      ></disgus-comments>
+
+      <script src="https://unpkg.com/disgus@0.1.6/dist/disgus.js" data-disgus></script>
+    
       {{ end }}
     </div>
   </div>
