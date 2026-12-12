@@ -92,7 +92,7 @@
       {{ end }}
 
 
-      {{ if and (ne .Type "page") (.Param "comments") }}
+      {{ if and (ne .Type "page") (.Params "comments") }}
       {{ if .Site.Params.giscus }}
         {{ partial "giscus-comments.html" . }}
       {{ end }}
